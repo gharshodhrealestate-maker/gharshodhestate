@@ -1,0 +1,6 @@
+{
+  "name": "Ghar Shodh Real Estate",
+  "description": "Curated residential properties for sale and rent across Mumbai and Pune. Browse verified homes, save favourites, and enquire directly on WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
